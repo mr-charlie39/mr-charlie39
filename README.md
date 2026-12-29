@@ -6,6 +6,7 @@ Remote full-stack developer building web products, AI/RAG features and business 
 - Core stack: Java, Spring Boot, Spring Security, React, Next.js, TypeScript, PostgreSQL, pgvector
 - Building: [Ghost AI](https://ghost-ai-design.vercel.app), a live collaborative AI system-architecture workspace
 - Also built: Quillum (RAG document intelligence), an offline-first client ERP, and a multi-role pharmacy management system
+- Merged open-source contributor to Dreamshift ([PR #8658](https://github.com/dreamshiftdev/dreamshift/pull/8658)) — I find real bugs, file them clearly, and ship tested fixes.
 - BS Software Engineering, University of Gujrat — Rank #1, Batch 2025, CGPA 4.00/4.00
 - Open to remote part-time internships, startup product work and project-based development
 
